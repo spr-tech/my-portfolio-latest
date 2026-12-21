@@ -16,12 +16,10 @@ type ProjectBase = {
   githubUrl?: string;
 };
 
-/** A large card with the problem, what was built and one decision, each labelled. */
+/** A large card with the problem and what was built, each labelled. */
 export type FeaturedProject = ProjectBase & {
   problem: string;
   built: string;
-  /** Every featured card should have one; the row is hidden while it's missing. */
-  decision?: string;
 };
 
 /** A smaller card for team work. Must state the team and my role. */
@@ -29,7 +27,6 @@ export type TeamProject = ProjectBase & {
   /** e.g. "Team of three · Interface engineer working with backend engineers". */
   teamLine: string;
   summary: string;
-  decision: string;
 };
 
 export type ProjectsPage = PageIntro & {
@@ -41,8 +38,6 @@ export type ProjectsPage = PageIntro & {
   labels: {
     problem: string;
     built: string;
-    decision: string;
-    live: string;
     github: string;
   };
 };

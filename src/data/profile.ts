@@ -66,7 +66,7 @@ export const profile: Profile = {
   },
   cv: {
     label: "Download CV",
-    href: "/files/Muizz-Jamiu_CV.pdf",
+    href: "/files/Muizz_Jamiu_Master_CV_.pdf",
     fileName: "Muizz-Jamiu-Cv.pdf",
   },
   copyright: "© 2026 Muizz Jamiu",

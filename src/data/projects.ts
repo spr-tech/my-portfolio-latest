@@ -7,7 +7,7 @@ import type { FeaturedProject, ProjectsPage, TeamProject } from "@/models/projec
 
 export const projectsPage: ProjectsPage = {
   title: "Projects",
-  intro: "Things I’ve built, and the decisions behind them.",
+  intro: "Things I’ve built, and the problems they solve.",
   metaDescription:
     "Projects by Muizz Jamiu, a frontend engineer in Lagos: a Fastship.Africa redesign concept, Flowboard, Enter, FoodBridge and EkoWatch, with the problem and what was built.",
   featuredTitle: "Featured",
@@ -17,8 +17,6 @@ export const projectsPage: ProjectsPage = {
   labels: {
     problem: "Problem",
     built: "Built",
-    decision: "Decision",
-    live: "Live site",
     github: "GitHub",
   },
 };
@@ -46,7 +44,6 @@ export const featuredProjects: FeaturedProject[] = [
     badge: "Solo project",
     problem: "Teams need one place to plan projects and see who’s doing what.",
     built: "A project management app with Kanban boards, priorities, due dates and team memberships.",
-    decision: "Permission checks run in server actions, so only owners and members can change a project.",
     tech: ["Next.js", "TypeScript", "Prisma", "PostgreSQL"],
     liveUrl: "https://flowboard-app-five.vercel.app/",
     githubUrl: "https://github.com/spr-tech/flowboard-app",
@@ -59,8 +56,6 @@ export const featuredProjects: FeaturedProject[] = [
     badge: "Internship · RWA Inc",
     problem: "Developers using an AI cloud IDE needed one dashboard for their workspaces and tools.",
     built: "Dashboard screens, a real-time AI chat, and pages for connecting GitHub, Notion and Stripe.",
-    decision:
-      "Built the screens before the backend was ready, with every API call in one place, so connecting the real backend meant changing one file instead of every page.",
     tech: ["Next.js", "TypeScript"],
     liveUrl: "https://enter.software/",
   },
@@ -76,7 +71,6 @@ export const teamProjects: TeamProject[] = [
     teamLine: "Team of three · Interface engineer working with backend engineers",
     summary:
       "Connects surplus food with people who need it. I built the request flow: pending, approved, declined, expired and cancelled.",
-    decision: "Users see messages the frontend writes, never backend internals.",
     tech: ["React", "TypeScript", "RTK Query"],
     liveUrl: "https://food-bridge-ruby.vercel.app/",
     githubUrl: "https://github.com/spr-tech/food-bridge",
@@ -90,7 +84,6 @@ export const teamProjects: TeamProject[] = [
     teamLine: "Team project · Interface engineer working with backend engineers",
     summary:
       "Lets Lagos residents report flooded roads and missed waste collection, for operators and authorities to act on.",
-    decision: "One sidebar layout shared by residents, waste operators and authorities.",
     tech: ["React", "TypeScript", "RTK Query"],
     liveUrl: "https://eko-watch.qocent.app/",
     githubUrl: "https://github.com/spr-tech/eko-watch-final",
