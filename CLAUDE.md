@@ -99,6 +99,7 @@ src/
 │   │   ├── card/card.tsx
 │   │   ├── typography/text.tsx
 │   │   ├── link/externalLink.tsx
+│   │   ├── link/cardLink.tsx     # Title link stretched over its card (whole card clickable)
 │   │   ├── icons/icons.tsx       # Inline SVG icons from the design, all aria-hidden
 │   │   └── themeToggle/themeToggle.tsx
 │   │
@@ -169,8 +170,10 @@ Rules:
 - `ui/` never imports from `content/` or `data/`. Pass things in as props.
 - Route files only render a content component and export `metadata`.
 - Images used on the page are imported from `src/assets/images/` (static imports), never referenced
-  by string path, so `next/image` gets width and height at build time. Images can be PNG or WebP:
-  `next/image` converts them to a modern format for the browser automatically. Screenshots are 16:10.
+  by string path, so `next/image` gets width and height at build time. Crop each screenshot to its frame's shape
+  (16:10 featured, 16:9 team): a wider image gets stretched to fill the frame's height and looks
+  blurry. Screenshots load at quality 90 so their text stays sharp. Images can be PNG or WebP:
+  `next/image` converts them to a modern format for the browser automatically.
 - Copy lives in `src/data/`, never hard-coded in components. Changing a project description should
   mean editing one data file.
 - Server Components by default. `"use client"` only where needed: `themeToggle.tsx`, `tabNav.tsx`,
@@ -373,8 +376,9 @@ These apply to every piece of copy in `src/data/`.
 - Experience and About copy comes from the CV and the design files in `docs/design/`. Three roles:
   TeSA Africa (Software Engineering Fellow), RWA Inc and STX Technology (Frontend Developer Intern).
 - Don't narrow the role to one industry anywhere on the site.
-- Each project card: screenshot, title, three short lines (the problem, what was built, one decision
-  and why), tech used, live link, GitHub link where public.
+- Each project card: screenshot, title, two short lines (the problem and what was built), tech
+  used, GitHub link where public. The whole card opens the live site in a new tab
+  (`cardLink.tsx` on the title, stretched over the card); there is no separate "Live site" link.
 - FoodBridge and EkoWatch are team projects. Say so, and state my role: interface engineer working
   with backend engineers.
 - Enter appears once only, not in both projects and experience.
