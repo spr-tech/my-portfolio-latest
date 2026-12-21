@@ -368,8 +368,8 @@ Light versions of Experience and About follow the same layout with the light tok
 
 These apply to every piece of copy in `src/data/`.
 
-- Featured projects: the Fastship.Africa redesign concept (first, badge "Concept"), Flowboard and
-  Enter. With an odd number of featured cards, the first spans the full row (screenshot beside the
+- Featured projects, in this order: Flowboard (first), Enter, then the Fastship.Africa redesign
+  concept (last, badge "Concept", since it showcases another company's product). With an odd number of featured cards, the first spans the full row (screenshot beside the
   text) once the grid has two columns, so no card sits alone with a gap beside it. Team projects (smaller cards):
   FoodBridge and EkoWatch, with the badge "Capstone project" (never "In progress", which reads as
   unfinished).
@@ -424,7 +424,7 @@ Engine Optimisation). This site is evidence that I care about performance, so it
 - Every image through `next/image` with correct `sizes`. Source images in PNG or WebP;
   `next/image` serves an optimised format.
 - The LCP (Largest Contentful Paint) element, measured with mobile Lighthouse: the first featured
-  screenshot (Fastship) on Projects, the first job card on Experience, the first bio paragraph on
+  screenshot (Flowboard) on Projects, the first job card on Experience, the first bio paragraph on
   About. The first featured screenshot loads with `loading="eager"` and `fetchPriority="high"`;
   every other screenshot stays lazy.
 - The sidebar photo is never the LCP element, so it uses `loading="eager"` (it's above the fold)

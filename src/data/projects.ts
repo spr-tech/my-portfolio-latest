@@ -9,7 +9,7 @@ export const projectsPage: ProjectsPage = {
   title: "Projects",
   intro: "Things I’ve built, and the problems they solve.",
   metaDescription:
-    "Projects by Muizz Jamiu, a frontend engineer in Lagos: a Fastship.Africa redesign concept, Flowboard, Enter, FoodBridge and EkoWatch, with the problem and what was built.",
+    "Projects by Muizz Jamiu, a frontend engineer in Lagos: Flowboard, Enter, a Fastship.Africa redesign concept, FoodBridge and EkoWatch, with the problem and what was built.",
   featuredTitle: "Featured",
   teamTitle: "Team projects",
   toolsLabel: "Tools I build with",
@@ -22,20 +22,6 @@ export const projectsPage: ProjectsPage = {
 };
 
 export const featuredProjects: FeaturedProject[] = [
-  {
-    slug: "fastship",
-    title: "Fastship.Africa redesign concept",
-    image: fastshipImage,
-    imageAlt: "Fastship.Africa redesign concept homepage",
-    badge: "Concept",
-    problem:
-      "Fastship’s homepage mixed businesses, food shipping and car import, so its main idea, comparing carriers in one place, got buried.",
-    built:
-      "A faster, clearer homepage and sign-in pages in Next.js, keeping Fastship’s real brand, content and customer quotes.",
-    tech: ["Next.js", "TypeScript", "Tailwind CSS"],
-    liveUrl: "https://fastship-concept.vercel.app/",
-    githubUrl: "https://github.com/spr-tech/fastship-concept",
-  },
   {
     slug: "flowboard",
     title: "Flowboard",
@@ -58,6 +44,20 @@ export const featuredProjects: FeaturedProject[] = [
     built: "Dashboard screens, a real-time AI chat, and pages for connecting GitHub, Notion and Stripe.",
     tech: ["Next.js", "TypeScript"],
     liveUrl: "https://enter.software/",
+  },
+  {
+    slug: "fastship",
+    title: "Fastship.Africa redesign concept",
+    image: fastshipImage,
+    imageAlt: "Fastship.Africa redesign concept homepage",
+    badge: "Concept",
+    problem:
+      "Fastship’s homepage mixed businesses, food shipping and car import, so its main idea, comparing carriers in one place, got buried.",
+    built:
+      "A faster, clearer homepage and sign-in pages in Next.js, keeping Fastship’s real brand, content and customer quotes.",
+    tech: ["Next.js", "TypeScript", "Tailwind CSS"],
+    liveUrl: "https://fastship-concept.vercel.app/",
+    githubUrl: "https://github.com/spr-tech/fastship-concept",
   },
 ];
 
